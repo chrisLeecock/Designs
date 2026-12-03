@@ -1,4 +1,4 @@
-# Designs
+# Projects
 
 This is where you will see the projects that I work on.
 
