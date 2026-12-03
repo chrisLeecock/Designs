@@ -18,4 +18,4 @@ I really like utility focused design, focus on modularity, ease of transportatio
 Want to know a secret?
 I've never actually built anything I've designed because they are too expensive; I also usually would need to buy new tools for each one.
 
-This will change because this is important to me. And I think it's important to see if my designs actually work and can be assembled.
+*everything subject to change
